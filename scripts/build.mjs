@@ -1,10 +1,11 @@
 import { readFileSync, writeFileSync } from "node:fs";
 
 const read = path => readFileSync(new URL(`../${path}`, import.meta.url));
+const images = ["night", "dawn", "stars", "moon", "fringe-below", "fringe-left"];
 
 export const build = () =>
-  ["night", "dawn"].reduce(
-    (source, sky) => source.replace(`__${sky.toUpperCase()}_SKY__`, `data:image/webp;base64,${read(`src/${sky}.webp`).toString("base64")}`),
+  images.reduce(
+    (source, name) => source.replace(`__${name.toUpperCase().replace("-", "_")}__`, `data:image/png;base64,${read(`src/${name}.png`).toString("base64")}`),
     read("src/plugin.js").toString(),
   );
 

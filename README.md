@@ -1,16 +1,27 @@
-![Borealis Glass: one aurora crossing from night into dawn, with the name of the theme written across it](assets/banner.webp)
+![Borealis Glass: a pixel landscape crossing from a night aurora into a pink dawn, with the name of the theme over the lake](assets/banner.webp)
 
 # Borealis Glass for Hermes Desktop
 
-A still aurora behind your conversations. Green and violet light over a blue-black sky at night, washed pigments on pale glass at dawn. Nothing moves, so nothing competes with the text or keeps your graphics card busy.
+A pixel aurora over mountains and a lake, behind your conversations. Mint and blue light under a moon at night, a pink sun on cream paper at dawn. The picture is still, so nothing competes with the text or keeps your graphics card busy.
 
-![Hermes Desktop at night: the aurora runs behind the sidebar and fades under the conversation](assets/night.webp)
+![Hermes Desktop at night: the aurora glows behind dark ridges, under the conversation](assets/night.webp)
 
-*Night, during a conversation. The sky dims under the text and comes back at full strength in the margins.*
+*Night, during a conversation.*
 
-![Hermes Desktop at dawn: the same aurora in pale green, lilac and rose behind the welcome screen](assets/dawn.webp)
+![Hermes Desktop at dawn: pink light, a low sun and green hills behind an empty chat](assets/dawn.webp)
 
 *Dawn, on a new chat. The theme follows the light and dark setting of Hermes.*
+
+## Two themes
+
+| Theme | What you get |
+| --- | --- |
+| **Borealis Glass** | The landscape, with the full set of details |
+| **Borealis Glass Plain** | The same colors and details, without the landscape |
+
+Both share the dithered rules, the checkered marks on tabs, the monospace tab titles, the mint message field and its square button.
+
+![Borealis Glass Plain, night on the left and dawn on the right](assets/plain.webp)
 
 ## Install
 
@@ -21,46 +32,42 @@ hermes plugins install sachabigou/borealis-glass
 Then, in Hermes Desktop:
 
 1. Open **Capabilities → Plugins**, search for **Borealis Glass**, open it and turn on **Desktop**.
-2. Open **Settings → Appearance** and choose **Borealis Glass**.
+2. Open **Settings → Appearance → Theme** and choose **Borealis Glass** or **Borealis Glass Plain**.
+
+To keep the landscape clear on an empty chat, as in the pictures above, turn off **Intro Splash** under **Settings → Appearance → General**.
 
 You can also copy [`desktop/plugin.js`](desktop/plugin.js) to `~/.hermes/desktop-plugins/borealis-glass/plugin.js`. The app picks it up without a restart.
 
 *Tested with Hermes 1.0.8 on macOS.*
 
-## Two interfaces, with or without glass
+## Both interfaces
 
-| | Window glass off | Window glass on |
-| --- | --- | --- |
-| Redesigned interface | Aurora in the whole window | Aurora over your desktop |
-| Classic interface | Colors only | Aurora over your desktop |
+The themes work in the classic interface and in the redesigned one, with window glass on or off. With glass on, your desktop shows through behind the landscape.
 
-In the classic interface, the sky needs window glass: under **Settings → Appearance → Window Translucency**, choose **Glass** and set **Tint** to 1 or more.
-
-![The classic interface at night, with window glass on](assets/classic.webp)
+![The redesigned interface at night, with the landscape running behind every panel](assets/redesign.webp)
 
 ## Palette
 
-![Twelve colors drawn as rays of light, six for the night on the left and six for the dawn on the right](assets/palette.webp)
+![Twelve colors dissolving into pixels, six for the night on the left and six for the dawn on the right](assets/palette.webp)
 
 | Color | Night | Dawn | Where you see it |
 | --- | --- | --- | --- |
-| Background | `#0a1218` | `#f1f5f6` | Window |
-| Text | `#e2edec` | `#07161c` | Conversations and menus |
-| Green | `#5fe0ae` | `#0b7558` | Accent, buttons, badges |
-| Violet | `#a493ff` | `#5d4cc2` | Active message field |
-| Cyan | `#5fd2dc` | `#0a6f80` | Terminal |
-| Blue | `#7db8ff` | `#1f63b0` | Terminal |
-| Rose | `#f27a9b` | `#b3264f` | Alerts |
-| Gold | `#f0cb84` | `#7d5a00` | Terminal |
+| Background | `#09090e` | `#f2eee4` | Window |
+| Text | `#ebeaf4` | `#141118` | Conversations and menus |
+| Mint | `#70efc4` | `#0b6f60` | Accent, buttons, labels |
+| Blue | `#4fb3e8` | `#1b659c` | Terminal |
+| Magenta | `#a892e8` | `#b52f70` | Terminal |
+| Gold | `#f2d08a` | `#7d5a00` | Terminal |
+| Red | `#ff7f9f` | `#b3264f` | Alerts |
 
-The tests check that text reaches a contrast of 4.5:1 on the surfaces of both palettes. If you pick another accent color in Hermes, the theme leaves it in place.
+The tests check the contrast of the text on every surface, and on every color of the landscape. If you pick another accent color in the redesigned interface, the themes leave it in place.
 
 ## Make it yours
 
-The aurora is drawn by a script, with no source image. Change a seed in [`scripts/sky.mjs`](scripts/sky.mjs) and you get another sky.
+The landscape is drawn by a script, with no source image. Change a seed in [`scripts/sky.mjs`](scripts/sky.mjs) and you get other mountains and another sky.
 
 ```bash
-npm run sky     # draws src/night.webp and src/dawn.webp, needs cwebp
+npm run sky     # draws the images in src/
 npm run build   # puts them in desktop/plugin.js
 npm test
 ```
@@ -69,7 +76,7 @@ Colors and styles live in [`src/plugin.js`](src/plugin.js). There is nothing to 
 
 ## Credits
 
-The idea of an aurora behind Hermes comes from [Borealis](https://github.com/Adolanium/hermes-borealis) by Adolanium, an animated theme I used and adapted before drawing this one. Borealis Glass is an independent project: its sky, palette and code were made from scratch and share nothing with it.
+The look follows [Borealis](https://github.com/Adolanium/hermes-borealis) by Adolanium, an animated theme I used and adapted before drawing this one: the pixel landscape, the moon and the dithered details come from that idea. The code, the drawings and the palette of Borealis Glass were made from scratch.
 
 It is not affiliated with Nous Research.
 
