@@ -20,7 +20,7 @@ hermes plugins install sachabigou/borealis-glass
 
 Then, in Hermes Desktop:
 
-1. Open **Capabilities → Plugins** and turn on **Borealis Glass**. Click **Rescan** if it is not listed yet.
+1. Open **Capabilities → Plugins**, search for **Borealis Glass**, open it and turn on **Desktop**.
 2. Open **Settings → Appearance** and choose **Borealis Glass**.
 
 You can also copy [`desktop/plugin.js`](desktop/plugin.js) to `~/.hermes/desktop-plugins/borealis-glass/plugin.js`. The app picks it up without a restart.
