@@ -1,0 +1,12 @@
+{
+  "name": "borealis-glass",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "GPL-3.0-only",
+  "scripts": {
+    "sky": "node scripts/sky.mjs",
+    "build": "node scripts/build.mjs",
+    "test": "node --test"
+  }
+}
